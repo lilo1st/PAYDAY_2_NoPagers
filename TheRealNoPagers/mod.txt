@@ -1,0 +1,15 @@
+
+{
+    "name": "TheRealNoPagers",
+    "description": "Hurry! Answer his pager before they raise the alarm. Try and improvise or something, I guess.",
+    "author": "lilo1st",
+    "version": "1.1.4",
+    "blt_version": 2,
+    "image": "StealthHM2.png",
+    "hooks": [
+        {
+            "hook_id": "lib/units/enemies/cop/copmovement",
+            "script_path": "TheRealNoPagers.lua"
+        }
+    ]
+}
